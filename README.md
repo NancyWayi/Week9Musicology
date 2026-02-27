@@ -8,6 +8,7 @@ Chroma represents pitch class energy, while timbre was represented using MFCC (l
 
 Self-similarity matrices (SSMs) were computed using cosine similarity to visualise structural repetition.
 
+
 Findings
 
 Chromagram:
