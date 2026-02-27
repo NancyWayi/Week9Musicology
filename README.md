@@ -2,11 +2,7 @@
 
 Method
 
-Chroma and timbre features were extracted in Sonic Visualiser.
-
-Chroma represents pitch class energy, while timbre was represented using MFCC (libextract).
-
-Self-similarity matrices (SSMs) were computed using cosine similarity to visualise structural repetition.
+Chroma and timbre features were extracted in Sonic Visualiser. Chromagram represents pitch class energy, while timbre was represented using MFCC (libextract).
 
 
 Findings
